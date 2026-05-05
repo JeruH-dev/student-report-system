@@ -1,0 +1,26 @@
+{
+  "name": "student-report-system-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "serve": "cd frontend && npm run serve",
+    "install:frontend": "cd frontend && npm install"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "pdf-lib": "^1.17.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.0",
+    "@types/react-dom": "^17.0.0",
+    "@vitejs/plugin-react": "latest",
+    "eslint": "^10.3.0",
+    "typescript": "^4.4.3",
+    "vite": "latest"
+  }
+}

@@ -1,0 +1,23 @@
+model Student {
+  id        Int     @id @default(autoincrement())
+  name      String
+  age       Int
+  class     String
+  scores    Score[]
+}
+
+model Score {
+  id        Int     @id @default(autoincrement())
+  studentId Int
+  subject   String
+  score     Float
+  student   Student @relation(fields: [studentId], references: [id])
+}
+
+model Report {
+  id        Int     @id @default(autoincrement())
+  studentId Int
+  term      String
+  generatedAt DateTime @default(now())
+  student   Student @relation(fields: [studentId], references: [id])
+}
