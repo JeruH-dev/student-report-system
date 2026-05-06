@@ -238,4 +238,3 @@ app.listen(PORT, async () => {
   console.log(`Server is running on http://localhost:${PORT}`);
   console.log('Test user: teacher@example.com / password123');
 });
-});
