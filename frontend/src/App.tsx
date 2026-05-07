@@ -10,11 +10,11 @@ import './styles/app.css';
 const App: React.FC = () => {
   return (
     <Router>
-      <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-        <nav style={{ backgroundColor: '#1f2937', color: 'white', padding: '1rem', textAlign: 'center' }}>
-          <h1 style={{ margin: 0 }}>Student Report System</h1>
+      <div id="root">
+        <nav>
+          <h1>Student Report System</h1>
         </nav>
-        <main style={{ flex: 1, padding: '1rem' }}>
+        <main>
           <Routes>
             <Route path="/" element={<Login />} />
             <Route path="/login" element={<Login />} />

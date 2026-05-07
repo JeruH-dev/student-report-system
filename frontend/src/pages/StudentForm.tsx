@@ -35,6 +35,7 @@ const StudentForm: React.FC = () => {
                     <label>Name:</label>
                     <input
                         type="text"
+                        placeholder="Student name"
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         required
@@ -44,6 +45,7 @@ const StudentForm: React.FC = () => {
                     <label>Age:</label>
                     <input
                         type="number"
+                        placeholder="Age"
                         value={age}
                         onChange={(e) => setAge(e.target.value)}
                         required
@@ -53,6 +55,7 @@ const StudentForm: React.FC = () => {
                     <label>Grade:</label>
                     <input
                         type="text"
+                        placeholder="Grade (e.g., 9, 10)"
                         value={grade}
                         onChange={(e) => setGrade(e.target.value)}
                         required

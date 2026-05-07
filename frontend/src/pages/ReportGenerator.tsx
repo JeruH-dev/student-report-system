@@ -29,7 +29,7 @@ const ReportGenerator: React.FC = () => {
     return (
         <div className="report-generator">
             <h1>Report Generator</h1>
-            <div style={{ marginBottom: '20px' }}>
+            <div className="form-group">
                 <input
                     type="text"
                     placeholder="Enter Student ID"
@@ -41,7 +41,7 @@ const ReportGenerator: React.FC = () => {
                     {loading ? 'Generating...' : 'Generate Report'}
                 </button>
             </div>
-            {error && <p style={{ color: 'red' }}>{error}</p>}
+            {error && <p className="error">{error}</p>}
             {reportData && <PdfPreview reportData={reportData} />}
         </div>
     );

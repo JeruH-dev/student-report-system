@@ -31,7 +31,7 @@ const ScoreEntryForm: React.FC<ScoreEntryFormProps> = ({ studentId, onSubmit }) 
     return (
         <form onSubmit={handleSubmit}>
             <h2>Enter Scores for Student ID: {studentId}</h2>
-            {error && <p style={{ color: 'red' }}>{error}</p>}
+            {error && <p className="error">{error}</p>}
             <div>
                 <label>
                     Subject:

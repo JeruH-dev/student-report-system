@@ -29,7 +29,7 @@ const Dashboard: React.FC = () => {
         <div>
             <h1>Dashboard</h1>
             {loading && <p>Loading students...</p>}
-            {error && <p style={{ color: 'red' }}>{error}</p>}
+            {error && <p className="error">{error}</p>}
             {!loading && !error && <StudentTable students={students} />}
         </div>
     );
